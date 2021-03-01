@@ -29,6 +29,3 @@ Welcome to the Pixel_CPP wiki!
     public float getY(){
         return y;
     }
-
-
-68l4z6Au7W-rL3tI3O15XQxlquJWKCYodlolHIdZ
